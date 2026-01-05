@@ -1,0 +1,6 @@
+#define CLS "\x1b[2J"
+#define TOP_LEFT "\x1b[H"
+#define BOLD "\x1b[1m"
+#define DEFAULT_COLOR "\x1b[0m"
+#define BACKGROUND_COLOR "\x1b[48;5;195m"
+#define CRIMSON "\x1b[38;5;124m"
